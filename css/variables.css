@@ -1,0 +1,57 @@
+/* ══════════════════════════════════════════
+   variables.css — Tokens de diseño globales
+══════════════════════════════════════════ */
+
+:root {
+  /* Fondos */
+  --bg:        #0d0f14;
+  --bg2:       #131720;
+  --bg3:       #1a2030;
+
+  /* Bordes */
+  --border:    #252d40;
+  --border2:   #2e3a52;
+
+  /* Acento principal */
+  --accent:      #2563eb;
+  --accent2:     #1d4ed8;
+  --accent-glow: rgba(37, 99, 235, 0.18);
+
+  /* Texto */
+  --text:  #e8edf5;
+  --text2: #8a96ab;
+  --text3: #4e5a70;
+
+  /* Semánticos */
+  --success:    #16a34a;
+  --success-bg: #052e16;
+  --danger:     #dc2626;
+  --danger-bg:  #2d0a0a;
+  --warning:    #d97706;
+  --warning-bg: #1c1200;
+
+  /* Radios */
+  --radius:    6px;
+  --radius-lg: 10px;
+
+  /* Tipografía */
+  --mono: 'DM Mono', monospace;
+  --sans: 'Sora', sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--sans);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow-x: hidden;
+}
